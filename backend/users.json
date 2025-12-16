@@ -1,0 +1,17 @@
+[
+  {
+    "id": "58096947-b229-4d96-b323-381f35d19021",
+    "email": "abc@example.com",
+    "password": "1234"
+  },
+  {
+    "id": "de3f50dc-c4cc-447e-b381-fba75a1ed16e",
+    "email": "hello@example.com",
+    "password": "123"
+  },
+  {
+    "id": "3f74df83-6600-4143-b21b-9dfe83c6603e",
+    "email": "hello@gmail.com",
+    "password": "123"
+  }
+]

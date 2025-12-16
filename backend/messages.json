@@ -1,0 +1,58 @@
+[
+  {
+    "id": "8d375911-0c7e-4d37-9292-451b564fb950",
+    "from": "hello@example.com",
+    "to": "abc@example.com",
+    "text": "Hello",
+    "timestamp": "2025-12-16T09:26:55.547Z"
+  },
+  {
+    "id": "fe9f9624-7de3-465d-a11d-fd80dfd6e8c8",
+    "from": "hello@example.com",
+    "to": "abc@example.com",
+    "text": "Hii",
+    "timestamp": "2025-12-16T09:27:01.140Z"
+  },
+  {
+    "id": "b83c20a8-c8d3-4a61-b6cf-da9594290a75",
+    "from": "hello@example.com",
+    "to": "abc@example.com",
+    "text": "Hloooo",
+    "timestamp": "2025-12-16T09:37:04.522Z"
+  },
+  {
+    "id": "0857f713-3296-42da-be18-0e6314e4bd2a",
+    "from": "hello@gmail.com",
+    "to": "abc@example.com",
+    "text": "Hloo",
+    "timestamp": "2025-12-16T09:41:21.063Z"
+  },
+  {
+    "id": "fc38cc18-e141-4b63-b536-3991e11ddd23",
+    "from": "abc@example.com",
+    "to": "hello@example.com",
+    "text": "Did this msg reach you?",
+    "timestamp": "2025-12-16T09:42:23.943Z"
+  },
+  {
+    "id": "f9edfcfd-bc19-4b7a-9a02-1eb6435174e0",
+    "from": "hello@gmail.com",
+    "to": "abc@example.com",
+    "text": "Heyy Hii",
+    "timestamp": "2025-12-16T09:42:50.176Z"
+  },
+  {
+    "id": "d062059a-2dea-49e4-b89a-ffa4659f86d4",
+    "from": "hello@example.com",
+    "to": "abc@example.com",
+    "text": "Yess",
+    "timestamp": "2025-12-16T09:43:27.999Z"
+  },
+  {
+    "id": "90a8d1b8-c180-4f68-b933-45f3fcdc9e6d",
+    "from": "hello@example.com",
+    "to": "hello@example.com",
+    "text": "Finee",
+    "timestamp": "2025-12-16T09:43:36.608Z"
+  }
+]
